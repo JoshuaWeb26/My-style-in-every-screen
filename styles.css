@@ -1,0 +1,282 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  padding: 20px;
+  background-color: #000;
+  color: #fff;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+div, body, main, section, footer, nav, ul, header {
+  box-sizing: border-box;
+  width: 100%;
+}
+
+/* Navegación superior */
+header {
+  background-color: blue;
+  border-radius: 6px;
+}
+
+.header-nav ul {
+  display: flex;
+  padding: 0;
+  justify-content: center;
+}
+
+.header-nav li {
+  list-style: none;
+  margin: 5px;
+}
+
+.header-nav a {
+  color: #fff;
+  display: inline-block;
+  padding: 6px 10px;
+  text-decoration: none;
+  transition: border-radius 0.5s, background-color 0.5s, opacity 0.5s;
+}
+
+.header-nav a:hover {
+  border-radius: 15px;
+  opacity: 0.5;
+}
+
+.header-nav a:active {
+  border-radius: 15px;
+  background-color: red;
+}
+
+/* Sección principal de presentación */
+.main-content {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  margin: 10px auto;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  max-width: 600px;
+  display: block;
+  object-fit: cover;
+  border-radius: 10px;
+  margin: 20px auto;
+}
+
+.title-content {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  text-align: center;
+  padding: 20px;
+  margin: 10px auto;
+}
+
+h1 {
+  font-size: 2.4rem;
+  text-align: left;
+  color: yellow;
+  margin: 15px auto;
+}
+
+p {
+  font-size: 1.2rem;
+  text-align: center;
+  color: #fff;
+  margin: 10px auto;
+  text-wrap: pretty;
+}
+
+/* Sección Grid de Portafolio */
+.portfolio h2 {
+  color: blue;
+  font-size: 1.7rem;
+  margin: 15px auto;
+  text-align: center;
+}
+
+.portfolio-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  margin: auto;
+  gap: 10px;
+  padding: 10px;
+}
+
+.portfolio-project {
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 10px;
+  max-width: 100%;
+  padding: 30px 15px;
+  font-size: 30px;
+  cursor: pointer;
+  transition: background-color 1.5s, border-radius 1.5s, opacity 0.3s;
+}
+
+.portfolio-project:first-child {
+  grid-column: span 2;
+}
+
+.portfolio-project:hover {
+  opacity: 0.8;
+}
+
+.portfolio-project:active {
+  background-color: red;
+  border-radius: 50px;
+}
+
+.portfolio-name {
+  font-size: 1.4rem;
+  color: #fff !important;
+  text-align: center;
+}
+
+/* Formulario */
+form {
+  width: 100%;
+  max-width: 500px;
+  border: 1px solid #fff;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+form h2 {
+  font-size: 1.6rem;
+  color: red;
+  text-align: center;
+  margin: 15px auto;
+}
+
+input, select {
+  width: 100%;
+  background-color: #111;
+  color: blue;
+  border: 1px solid #fff;
+  border-radius: 5px;
+  padding: 9px 15px;
+  font-size: 1.2rem;
+  margin: 5px auto;
+  transition: border 1.5s, border-radius 1.5s;
+}
+
+input:focus, select:focus,
+input:active, select:active {
+  border-radius: 30px;
+  border: 3px solid blue;
+  outline: none;
+}
+
+label {
+  text-align: left;
+  font-size: 1.3rem;
+  line-height: 2;
+  color: #fff;
+  width: 100%;
+}
+
+input[type="checkbox"] {
+  margin: 10px;
+  padding: 10px;
+  font-size: 1.3rem;
+  width: auto;
+}
+
+fieldset {
+  width: 100%;
+  margin: 18px 0;
+  padding: 15px;
+  border: 1px solid #fff;
+  border-radius: 5px;
+}
+
+legend {
+  padding: 16px;
+  border: 1px solid #fff;
+  background-color: transparent;
+  color: #fff;
+  border-radius: 5px;
+}
+
+option {
+  background-color: #000;
+  color: #fff;
+}
+
+input[type="submit"] {
+  background-color: blue;
+  color: #fff;
+  cursor: pointer;
+  font-weight: bold;
+  width: 100%;
+  max-width: 180px;
+  padding: 11px 15px;
+  margin: 15px auto;
+  border: none;
+  border-radius: 5px;
+  transition: border-radius 1.5s, background-color 1.5s;
+}
+
+input[type="submit"]:active {
+  border-radius: 35px;
+  background-color: #af69ff;
+}
+
+/* Footer */
+footer {
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
+  padding: 20px;
+  margin-top: 40px;
+  background-color: blue;
+  color: #fff;
+  text-align: center;
+}
+
+/* =========================================
+   MEDIA QUERIES (Adaptación a Laptops/PC)
+   ========================================= */
+
+@media screen and (min-width: 500px) {
+  .main-content {
+    display: grid;
+    width: 100%;
+    max-width: 1500px; /* Adaptada al ancho de una laptop */
+    grid-template-columns: 45% 45%;
+    justify-content: center;
+    align-items: center;
+    gap: 10%;
+    box-sizing: border-box;
+    text-align: center;
+    margin: 20px auto;
+    padding: 10px;
+  }
+
+  main {
+    display: grid;
+    width: 100%;
+    max-width: 1500px;
+    grid-template-columns: 45% 45%;
+    justify-content: center;
+    align-items: start;
+    gap: 10px;
+    box-sizing: border-box;
+    text-align: center;
+    margin: 20px auto;
+    padding: 15px;
+  }
+}
